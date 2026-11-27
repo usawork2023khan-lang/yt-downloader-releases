@@ -1,0 +1,9 @@
+{
+    "version":  "1.0.0",
+    "release_date":  "2026-11-27",
+    "min_os":  "Windows 10",
+    "download_url":  "https://github.com/usawork2023khan-lang/yt-downloader-releases/releases/download/v1.0.0/YTDownloader_Setup.exe",
+    "sha256":  "166E8AA9882AE55C283A981C5E777CB15E3B44C1B2CD5FBF034FA71E986F81C8",
+    "size_bytes":  163966456,
+    "release_notes":  "First release of YT Downloader: paste a link, Analyze, pick quality/format and download - all videos in parallel, pause/resume, download history with already-downloaded detection, and automatic update checks."
+}
