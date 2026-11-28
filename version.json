@@ -1,9 +1,9 @@
 {
-    "version": "1.0.1",
+    "version": "1.0.2",
     "release_date": "2026-11-28",
     "min_os": "Windows 10",
-    "download_url": "https://github.com/usawork2023khan-lang/yt-downloader-releases/releases/download/v1.0.1/YTDownloader_Setup.exe",
-    "sha256": "2F9621539DFA4DDA541F5D0134CDE97ADA2817AD0209EE179B31AE8E7EC0453A",
-    "size_bytes": 163968455,
-    "release_notes": "## YT Downloader v1.0.1\n\n- Fixed the app icon in the taskbar / Alt-Tab\n- Fixed \"Show in folder\" for downloads whose titles contain spaces\n- Downloads auto-retry on network errors (up to 10 retries with backoff)\n- Starting a download jumps straight to the Downloads page, with a live red badge counting active and paused downloads\n- New \"Contact on WhatsApp\" button in Settings (By Abdullah Khan)\n- New sidebar branding panel: \"Gift From Abdullah Khan\" with his WhatsApp number and a big WhatsApp button"
+    "download_url": "https://github.com/usawork2023khan-lang/yt-downloader-releases/releases/download/v1.0.2/YTDownloader_Setup.exe",
+    "sha256": "3ADAB6E4E3631D949C9D1D88CE0E4063D6E1A57A42792657BF11489A5ED1BD26",
+    "size_bytes": 164003424,
+    "release_notes": "## YT Downloader v1.0.2\n\n- New sidebar layout: the version now sits up top next to the app name\n- New Thumbnail Downloader page: paste a video link to get and save its biggest, best-quality thumbnail\n- New \"Follow Me for More Free Software\" buttons: Facebook, WhatsApp Channel and X (Twitter)\n- New \"Check for Updates\" button in the sidebar - it also tells you when you are already up to date\n- Settings moved to the bottom of the sidebar"
 }
